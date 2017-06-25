@@ -53,3 +53,47 @@
      +"body": "Saludos de tinker",
    }
 ```
+
+## 조건절
+```
+>>> DB::table('posts')->where('id', '=', 1)->get();
+=> Illuminate\Support\Collection {#643
+     all: [
+       {#644
+         +"id": 1,
+         +"title": "Hello Database",
+         +"body": "Greeting from tinker",
+       },
+     ],
+   }
+>>> DB::table('posts')->where('id', 1)->get();
+=> Illuminate\Support\Collection {#651
+     all: [
+       {#671
+         +"id": 1,
+         +"title": "Hello Database",
+         +"body": "Greeting from tinker",
+       },
+     ],
+   }
+>>> DB::table('posts')->whereId(1)->get();
+=> Illuminate\Support\Collection {#662
+     all: [
+       {#642
+         +"id": 1,
+         +"title": "Hello Database",
+         +"body": "Greeting from tinker",
+       },
+     ],
+   }
+>>> DB::table('posts')->where(function ($query){ $query->where('id', 1); })->get();
+=> Illuminate\Support\Collection {#684
+     all: [
+       {#679
+         +"id": 1,
+         +"title": "Hello Database",
+         +"body": "Greeting from tinker",
+       },
+     ],
+   }
+```
