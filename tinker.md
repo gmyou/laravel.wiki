@@ -1,7 +1,12 @@
 # tinker
+## 삽입 
 ```
 >>> DB::insert('INSERT INTO posts(title, body) VALUE(?, ?)', ['Ola Database', 'Saludos de tinker']);
 => true
+```
+
+## 프로퍼티 접근 
+```
 >>> $posts = DB::table('posts')->get();
 => Illuminate\Support\Collection {#645
      all: [
@@ -19,6 +24,10 @@
    }
 >>> $posts[0]->title;
 => "Hello Database"
+```
+
+## 인스턴스 쿼리
+```
 >>> $post = DB::selectOne('SELECT * FROM posts WHERE id=?', [1]);
 => {#660
      +"id": 1,
@@ -27,4 +36,20 @@
    }
 >>> $post->title;
 => "Hello Database"
+```
+
+## 데이터조회
+```
+>>> DB::table('posts')->first();
+=> {#675
+     +"id": 1,
+     +"title": "Hello Database",
+     +"body": "Greeting from tinker",
+   }
+>>> DB::table('posts')->find(2);
+=> {#674
+     +"id": 2,
+     +"title": "Ola Database",
+     +"body": "Saludos de tinker",
+   }
 ```
