@@ -74,4 +74,6 @@ class ArticlesController extends Controller
 * [GET /articles/1](http://127.0.0.1:8000/articles/1)
 
 ## 메서드 오버라이드 (PUT)
+* HTTP 브라우저는 PUT, DELETE 메서드 없음
+* 마찬가지로 **DELETE** 사용
 ![2017-06-26 5 06 57](https://user-images.githubusercontent.com/4516967/27519377-9d32d328-5a2d-11e7-9ed3-67e11f02719a.png)
