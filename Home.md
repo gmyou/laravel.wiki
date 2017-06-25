@@ -1,2 +1,2 @@
 Welcome to the laravel wiki!
-* tinker
+* [tinker](https://github.com/gmyou/laravel/wiki/tinker)
