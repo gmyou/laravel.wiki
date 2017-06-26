@@ -2,9 +2,9 @@
 [#358a1584f5d2c48bb14127aec60a9ef52c47571d](https://github.com/gmyou/laravel/commit/358a1584f5d2c48bb14127aec60a9ef52c47571d)
 ## Model 생성
 ```bash
-Youui-MacBook-Air:dev-develop gmyou$ php artisan make:model Post
+$ php artisan make:model Post
 Model created successfully.
-Youui-MacBook-Air:dev-develop gmyou$ php artisan make:model Author
+$ php artisan make:model Author
 Model created successfully.
 ```
 
