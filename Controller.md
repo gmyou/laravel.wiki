@@ -2,7 +2,7 @@
 [#3958e85b959566504213d3e5c71f47af4a6bc907](https://github.com/gmyou/laravel/commit/3958e85b959566504213d3e5c71f47af4a6bc907)
 ## 생성
 ```bash
-Youui-MacBook-Air:dev-develop gmyou$ php artisan make:controller WelcomController
+$ php artisan make:controller WelcomController
 Controller created successfully.
 ```
 
