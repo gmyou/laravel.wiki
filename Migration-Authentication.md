@@ -22,3 +22,12 @@ Migrated: 2014_10_12_100000_create_password_resets_table
      id: 1,
    }
 ```
+
+## Authentication
+
+```tinker
+$ php artisan make:auth
+Authentication scaffolding generated successfully.
+```
+
+[ea21f2e78b829e17a801b9fb2cbba1d4fe109c20](https://github.com/gmyou/laravel/commit/ea21f2e78b829e17a801b9fb2cbba1d4fe109c20)
