@@ -47,3 +47,53 @@ New version is available (current: v0.8.1, latest: v0.8.8)
 >>> $author->save();
 => true
 ```
+
+## Relation
+```bash
+$ php artisan make:migration create_articles_table --create=articles
+Created Migration: 2017_06_27_133756_create_articles_table
+```
+database/migrations/2017_06_27_133756_create_articles_table.php
+```php
+    public function up()
+    {
+        Schema::create('articles', function (Blueprint $table) {
+            $table->increments('id');
+            
+            $table->integer('user_id')->unsigned()->index();
+            $table->string('title');
+            $table->text('content');
+
+            $table->timestamps();
+
+            $table->foreign('user_id')->references('id')->on('users')
+                  ->onUpdate('cascade')->onDelete('cascade');
+        });
+    }
+```
+```sql
+mysql> desc articles;
++------------+------------------+------+-----+---------+----------------+
+| Field      | Type             | Null | Key | Default | Extra          |
++------------+------------------+------+-----+---------+----------------+
+| id         | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+| user_id    | int(10) unsigned | NO   | MUL | NULL    |                |
+| title      | varchar(255)     | NO   |     | NULL    |                |
+| content    | text             | NO   |     | NULL    |                |
+| created_at | timestamp        | YES  |     | NULL    |                |
+| updated_at | timestamp        | YES  |     | NULL    |                |
++------------+------------------+------+-----+---------+----------------+
+6 rows in set (0.00 sec)
+mysql> show create table articles;
+CREATE TABLE `articles` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `user_id` int(10) unsigned NOT NULL,
+  `title` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `content` text COLLATE utf8mb4_unicode_ci NOT NULL,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  KEY `articles_user_id_index` (`user_id`),
+  CONSTRAINT `articles_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+```
