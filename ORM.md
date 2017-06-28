@@ -59,11 +59,11 @@ database/migrations/2017_06_27_133756_create_articles_table.php
     {
         Schema::create('articles', function (Blueprint $table) {
             $table->increments('id');
-            
+            /* add */
             $table->integer('user_id')->unsigned()->index();
             $table->string('title');
             $table->text('content');
-
+            /* add */
             $table->timestamps();
 
             $table->foreign('user_id')->references('id')->on('users')
