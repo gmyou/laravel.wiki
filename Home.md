@@ -4,3 +4,4 @@ Welcome to the laravel wiki!
 * [Resource-Controller](https://github.com/gmyou/laravel/wiki/Resource-Controller)
 * [Migration Authentication](https://github.com/gmyou/laravel/wiki/Migration-Authentication)
 * [ORM](https://github.com/gmyou/laravel/wiki/ORM)
+* [Migration](https://github.com/gmyou/laravel/wiki/Migration)
