@@ -3,13 +3,15 @@
 3. Run migration
 
 ## Make Seeder
+
 ```bash
 php artisan db:seed --class=UsersTableSeeder
 ```
 
 
 ## Edit migraion file (database/migrations/...)
-``php
+
+```php
 <?php
 
 use Illuminate\Support\Facades\Schema;
@@ -54,6 +56,7 @@ class CreateUsersTable extends Migration
 ```
 
 ## Run migration
+
 ```bash
 php artisan migrate
 ```
