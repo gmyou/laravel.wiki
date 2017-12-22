@@ -5,3 +5,4 @@ Welcome to the laravel wiki!
 * [Migration Authentication](https://github.com/gmyou/laravel/wiki/Migration-Authentication)
 * [ORM](https://github.com/gmyou/laravel/wiki/ORM)
 * [Migration](https://github.com/gmyou/laravel/wiki/Migration)
+* [Seeding](https://github.com/gmyou/laravel/wiki/Seeding)
