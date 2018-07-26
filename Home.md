@@ -1,4 +1,5 @@
-Welcome to the laravel wiki!
+## 기본 용어 및 작업
+
 * [tinker](https://github.com/gmyou/laravel/wiki/tinker)
 * [Controller](https://github.com/gmyou/laravel/wiki/Controller)
 * [Resource-Controller](https://github.com/gmyou/laravel/wiki/Resource-Controller)
@@ -6,3 +7,9 @@ Welcome to the laravel wiki!
 * [ORM](https://github.com/gmyou/laravel/wiki/ORM)
 * [Migration](https://github.com/gmyou/laravel/wiki/Migration)
 * [Seeding](https://github.com/gmyou/laravel/wiki/Seeding)
+
+## 작업 순서
+
+1. DB 만든다
+1. 모델을 만든다
+1. 마이그레이션을 한다
