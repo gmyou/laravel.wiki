@@ -8,8 +8,9 @@
 * [Migration](https://github.com/gmyou/laravel/wiki/Migration)
 * [Seeding](https://github.com/gmyou/laravel/wiki/Seeding)
 
-## 작업 순서
+## 모델 작업 순서
 
 1. DB 만든다
 1. 모델을 만든다
 1. 마이그레이션을 한다
+1. 열을 추가한다
